@@ -25,11 +25,11 @@ export const Contact = () => {
           <div className="relative">
             <p className="text-sm uppercase tracking-widest text-primary mb-3">Let's connect</p>
             <h2 className="text-4xl md:text-6xl font-bold mb-6">
-              Have a project <br />
-              <span className="text-gradient">in mind?</span>
+              Got an Oppurtunity? <br />
+              <span className="text-gradient">Lets talk</span>
             </h2>
             <p className="text-lg text-muted-foreground max-w-xl mx-auto mb-10">
-              I'm always open to discussing new opportunities, collaborations, or just chatting about tech.
+              I'm actively looking for SDE, Full stack developer roles. Drop a mail.
             </p>
 
             <div className="grid sm:grid-cols-3 gap-4 mb-10">
